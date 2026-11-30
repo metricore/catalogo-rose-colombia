@@ -81,9 +81,33 @@ function imgType(bytes) {
   return null;
 }
 
+
+// Migración única: separa las sandalias con varios colores en un producto por color (pedido por Orlando, 2026-11-30).
+async function splitSandalsOnce(env) {
+  if (await env.DB.get('mig:split-sandalias-v1')) return;
+  const raw = await env.DB.get('catalog');
+  if (raw) {
+    const data = JSON.parse(raw), out = [];
+    let n = 0;
+    for (const p of data.products || []) {
+      if (String(p.cat || '').toLowerCase().startsWith('sandalia') && (p.colors || []).length > 1) {
+        p.colors.forEach((c, k) => out.push({ ...p, id: `${p.id}c${k}`, colors: [c] }));
+        n++;
+      } else out.push(p);
+    }
+    if (n) {
+      await env.DB.put('bk:antes-de-separar-sandalias', raw, { expirationTtl: 60 * 60 * 24 * 90 });
+      data.products = out;
+      await env.DB.put('catalog', JSON.stringify(data));
+    }
+  }
+  await env.DB.put('mig:split-sandalias-v1', new Date().toISOString());
+}
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url), path = url.pathname;
+    if (path === '/catalog.json' || path === '/api/catalog') await splitSandalsOnce(env);
 
     if (path === '/catalog.json' && req.method === 'GET') {
       const data = await loadCatalog(env, url.searchParams.has('t'));
