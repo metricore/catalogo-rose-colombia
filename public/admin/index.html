@@ -153,7 +153,7 @@ function prodHTML(p,i,cats){
       <div class="addc" data-a="addc">+ Agregar color<br>(subir foto)</div></div>
     <div class="row" style="justify-content:space-between">
       <label class="chk"><input type="checkbox" data-f="visible" ${p.visible!==false?'checked':''}> Mostrar en el catálogo</label>
-      <div class="row"><button class="ghost" data-a="up" ${i?'':'disabled'}>↑ Subir</button><button class="ghost" data-a="down" ${i<D.products.length-1?'':'disabled'}>↓ Bajar</button><button class="danger" data-a="delp">Eliminar producto</button></div>
+      <div class="row"><button class="ghost" data-a="up" ${i?'':'disabled'}>↑ Subir</button><button class="ghost" data-a="down" ${i<D.products.length-1?'':'disabled'}>↓ Bajar</button>${(p.colors||[]).length>1?'<button class="ghost" data-a="split" title="Crea un producto aparte por cada color">Separar colores</button>':''}<button class="danger" data-a="delp">Eliminar producto</button></div>
     </div>
   </div></details>`;
 }
@@ -176,6 +176,12 @@ function bind(){
       const ins=app.querySelectorAll(`details.prod[data-i="${i}"] [data-c="name"]`);ins[ins.length-1]?.focus();}});
     det.querySelector('[data-a="up"]').onclick=()=>{D.products.splice(i-1,0,...D.products.splice(i,1));touch();render();};
     det.querySelector('[data-a="down"]').onclick=()=>{D.products.splice(i+1,0,...D.products.splice(i,1));touch();render();};
+    const sb=det.querySelector('[data-a="split"]'); if(sb)sb.onclick=()=>{
+      if(!confirm('¿Separar "'+p.name+'" en '+p.colors.length+' productos, uno por color? Cada uno queda con el mismo precio, tallas y descripción, y luego puedes editarlos por separado.'))return;
+      const base=Date.now().toString(36);
+      const parts=p.colors.map((c,k)=>({...p,id:p.id+'c'+base+k,colors:[c]}));
+      D.products.splice(i,1,...parts); parts.forEach(x=>open.add(x.id)); touch(); render();
+      st.textContent='Separado. Revisa cada color y toca Guardar cambios.';};
     det.querySelector('[data-a="delp"]').onclick=()=>{if(confirm('¿Eliminar "'+p.name+'" del catálogo?')){D.products.splice(i,1);touch();render();}};
   });
   document.getElementById('addp').onclick=()=>{const id='p'+Date.now().toString(36);
