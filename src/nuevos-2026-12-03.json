@@ -1,0 +1,308 @@
+[
+ {
+  "id": "n01",
+  "ref": "",
+  "visible": true,
+  "cat": "Jeans Bota Ancha",
+  "name": "JEANS BOTA ANCHA",
+  "desc": "Tiro alto, bota ancha, lavado oscuro con detalles desgastados.",
+  "detalle": 0,
+  "mayor": 0,
+  "sizes": "8,10,12,14,16",
+  "colors": [
+   {
+    "name": "Azul oscuro",
+    "img": "uploads/nuevo-01.webp"
+   }
+  ]
+ },
+ {
+  "id": "n02",
+  "ref": "",
+  "visible": true,
+  "cat": "Jeans Bota Ancha",
+  "name": "JEANS BOTA ANCHA",
+  "desc": "Tiro alto, bota ancha, lavado claro.",
+  "detalle": 0,
+  "mayor": 0,
+  "sizes": "8,10,12,14,16",
+  "colors": [
+   {
+    "name": "Azul claro",
+    "img": "uploads/nuevo-02.webp"
+   }
+  ]
+ },
+ {
+  "id": "n03",
+  "ref": "",
+  "visible": true,
+  "cat": "Jeans Bota Ancha",
+  "name": "JEANS BOTA ANCHA",
+  "desc": "Tiro alto, bota ancha, lavado claro con detalle desgastado en bolsillo.",
+  "detalle": 0,
+  "mayor": 0,
+  "sizes": "8,10,12,14,16",
+  "colors": [
+   {
+    "name": "Azul claro",
+    "img": "uploads/nuevo-03.webp"
+   }
+  ]
+ },
+ {
+  "id": "n04",
+  "ref": "",
+  "visible": true,
+  "cat": "Jeans Bota Ancha",
+  "name": "JEANS BOTA ANCHA",
+  "desc": "Tiro alto, bota ancha, lavado medio.",
+  "detalle": 0,
+  "mayor": 0,
+  "sizes": "8,10,12,14,16",
+  "colors": [
+   {
+    "name": "Azul medio",
+    "img": "uploads/nuevo-04.webp"
+   }
+  ]
+ },
+ {
+  "id": "n05",
+  "ref": "",
+  "visible": true,
+  "cat": "Jeans Push Up",
+  "name": "JEANS SKINNY",
+  "desc": "Tiro alto, bota tubo, lavado vintage.",
+  "detalle": 0,
+  "mayor": 0,
+  "sizes": "8,10,12,14,16",
+  "colors": [
+   {
+    "name": "Azul vintage",
+    "img": "uploads/nuevo-05.webp"
+   }
+  ]
+ },
+ {
+  "id": "n06",
+  "ref": "",
+  "visible": true,
+  "cat": "Jeans Push Up",
+  "name": "JEANS SKINNY",
+  "desc": "Tiro alto, bota tubo, lavado medio con desgastes.",
+  "detalle": 0,
+  "mayor": 0,
+  "sizes": "8,10,12,14,16",
+  "colors": [
+   {
+    "name": "Azul medio",
+    "img": "uploads/nuevo-06.webp"
+   }
+  ]
+ },
+ {
+  "id": "n07",
+  "ref": "",
+  "visible": true,
+  "cat": "Jeans Push Up",
+  "name": "JEANS SKINNY",
+  "desc": "Tiro alto, bota tubo, bolsillos frontales de parche.",
+  "detalle": 0,
+  "mayor": 0,
+  "sizes": "8,10,12,14,16",
+  "colors": [
+   {
+    "name": "Azul medio",
+    "img": "uploads/nuevo-07.webp"
+   }
+  ]
+ },
+ {
+  "id": "n08",
+  "ref": "",
+  "visible": true,
+  "cat": "Jeans Push Up",
+  "name": "JEANS SKINNY",
+  "desc": "Tiro alto, bota tubo, lavado medio con detalle desgastado.",
+  "detalle": 0,
+  "mayor": 0,
+  "sizes": "8,10,12,14,16",
+  "colors": [
+   {
+    "name": "Azul medio",
+    "img": "uploads/nuevo-08.webp"
+   }
+  ]
+ },
+ {
+  "id": "n09",
+  "ref": "",
+  "visible": true,
+  "cat": "Jeans Push Up",
+  "name": "JEANS SKINNY",
+  "desc": "Tiro alto, bota tubo, color negro.",
+  "detalle": 0,
+  "mayor": 0,
+  "sizes": "8,10,12,14,16",
+  "colors": [
+   {
+    "name": "Negro",
+    "img": "uploads/nuevo-09.webp"
+   }
+  ]
+ },
+ {
+  "id": "n10",
+  "ref": "",
+  "visible": true,
+  "cat": "Jeans Bota Recta",
+  "name": "JEANS BOTA RECTA",
+  "desc": "Tiro alto, bota recta, color blanco.",
+  "detalle": 0,
+  "mayor": 0,
+  "sizes": "8,10,12,14,16",
+  "colors": [
+   {
+    "name": "Blanco",
+    "img": "uploads/nuevo-10.webp"
+   }
+  ]
+ },
+ {
+  "id": "n11",
+  "ref": "",
+  "visible": true,
+  "cat": "Jeans Wide Leg",
+  "name": "JEANS PALAZZO",
+  "desc": "Bota ancha recta, lavado oscuro con efecto tinturado.",
+  "detalle": 0,
+  "mayor": 0,
+  "sizes": "8,10,12,14,16",
+  "colors": [
+   {
+    "name": "Azul tinturado",
+    "img": "uploads/nuevo-11.webp"
+   }
+  ]
+ },
+ {
+  "id": "n12",
+  "ref": "",
+  "visible": true,
+  "cat": "Jeans Wide Leg",
+  "name": "JEANS PALAZZO",
+  "desc": "Bota ancha recta, cintura cruzada, lavado medio.",
+  "detalle": 0,
+  "mayor": 0,
+  "sizes": "8,10,12,14,16",
+  "colors": [
+   {
+    "name": "Azul medio",
+    "img": "uploads/nuevo-12.webp"
+   }
+  ]
+ },
+ {
+  "id": "n13",
+  "ref": "",
+  "visible": true,
+  "cat": "Jeans Wide Leg",
+  "name": "JEANS PALAZZO",
+  "desc": "Bota ancha recta, cintura cruzada, lavado claro.",
+  "detalle": 0,
+  "mayor": 0,
+  "sizes": "8,10,12,14,16",
+  "colors": [
+   {
+    "name": "Azul claro",
+    "img": "uploads/nuevo-13.webp"
+   }
+  ]
+ },
+ {
+  "id": "n14",
+  "ref": "",
+  "visible": true,
+  "cat": "Jeans Wide Leg",
+  "name": "JEANS PALAZZO",
+  "desc": "Bota ancha recta, lavado oscuro.",
+  "detalle": 0,
+  "mayor": 0,
+  "sizes": "8,10,12,14,16",
+  "colors": [
+   {
+    "name": "Azul oscuro",
+    "img": "uploads/nuevo-14.webp"
+   }
+  ]
+ },
+ {
+  "id": "n15",
+  "ref": "",
+  "visible": true,
+  "cat": "Jeans Wide Leg",
+  "name": "JEANS PALAZZO",
+  "desc": "Bota ancha recta, lavado medio.",
+  "detalle": 0,
+  "mayor": 0,
+  "sizes": "8,10,12,14,16",
+  "colors": [
+   {
+    "name": "Azul medio",
+    "img": "uploads/nuevo-15.webp"
+   }
+  ]
+ },
+ {
+  "id": "n16",
+  "ref": "",
+  "visible": true,
+  "cat": "Jeans Wide Leg",
+  "name": "JEANS PALAZZO",
+  "desc": "Bota ancha recta, lavado vintage.",
+  "detalle": 0,
+  "mayor": 0,
+  "sizes": "8,10,12,14,16",
+  "colors": [
+   {
+    "name": "Azul vintage",
+    "img": "uploads/nuevo-16.webp"
+   }
+  ]
+ },
+ {
+  "id": "n17",
+  "ref": "",
+  "visible": true,
+  "cat": "Jeans Wide Leg",
+  "name": "JEANS BAGGY",
+  "desc": "Corte baggy, lavado oscuro.",
+  "detalle": 0,
+  "mayor": 0,
+  "sizes": "8,10,12,14,16",
+  "colors": [
+   {
+    "name": "Azul oscuro",
+    "img": "uploads/nuevo-17.webp"
+   }
+  ]
+ },
+ {
+  "id": "n18",
+  "ref": "",
+  "visible": true,
+  "cat": "Jeans Wide Leg",
+  "name": "JEANS BAGGY",
+  "desc": "Corte baggy, lavado gris.",
+  "detalle": 0,
+  "mayor": 0,
+  "sizes": "8,10,12,14,16",
+  "colors": [
+   {
+    "name": "Gris",
+    "img": "uploads/nuevo-18.webp"
+   }
+  ]
+ }
+]

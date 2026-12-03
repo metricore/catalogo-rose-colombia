@@ -2,6 +2,7 @@
 // Sirve /catalog.json, las fotos subidas (/u/*) y la API del panel (/api/*).
 // Lo demás (catálogo, panel, fotos iniciales) son archivos estáticos de /public.
 import seed from './seed.json';
+import nuevos20261203 from './nuevos-2026-12-03.json';
 
 const enc = new TextEncoder();
 const json = (data, status = 200, headers = {}) =>
@@ -104,10 +105,30 @@ async function splitSandalsOnce(env) {
   await env.DB.put('mig:split-sandalias-v1', new Date().toISOString());
 }
 
+// Migración única: agrega 18 jeans nuevos (pedido por Orlando, 2026-12-03). Se insertan después del último jean.
+async function addJeans20261203(env) {
+  if (await env.DB.get('mig:add-jeans-2026-12-03')) return;
+  const raw = await env.DB.get('catalog');
+  if (raw) {
+    const data = JSON.parse(raw), list = data.products || [];
+    const have = new Set(list.map((p) => p.id));
+    const add = nuevos20261203.filter((p) => !have.has(p.id));
+    if (add.length) {
+      await env.DB.put('bk:antes-de-jeans-2026-12-03', raw, { expirationTtl: 60 * 60 * 24 * 90 });
+      let at = -1;
+      list.forEach((p, i) => { if (String(p.cat || '').toLowerCase().startsWith('jean')) at = i; });
+      list.splice(at + 1, 0, ...add);
+      data.products = list;
+      await env.DB.put('catalog', JSON.stringify(data));
+    }
+  }
+  await env.DB.put('mig:add-jeans-2026-12-03', new Date().toISOString());
+}
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url), path = url.pathname;
-    if (path === '/catalog.json' || path === '/api/catalog') await splitSandalsOnce(env);
+    if (path === '/catalog.json' || path === '/api/catalog') { await splitSandalsOnce(env); await addJeans20261203(env); }
 
     if (path === '/catalog.json' && req.method === 'GET') {
       const data = await loadCatalog(env, url.searchParams.has('t'));
